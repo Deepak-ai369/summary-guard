@@ -1,0 +1,6 @@
+Agent: Namaste, this is the clinic's assistant. How can I help you today?
+Caller: Hi, I want to book a cleaning for tomorrow at 4 pm.
+Agent: Sure. May I have your name?
+Caller: Rakesh Menon.
+Agent: Booked for tomorrow at 4 pm, Rakesh. We will send a reminder on WhatsApp.
+Caller: Thank you.
